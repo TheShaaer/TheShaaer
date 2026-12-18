@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+<title id="title">Experience and product impact</title>
+<desc id="desc">Four or more years of product and web design experience; 14 or more design engagements; eight client markets.</desc>
+<style>
+.n{font:700 60px Inter,"Segoe UI",Arial,sans-serif;fill:#73F3B0;letter-spacing:-2px}
+.l{font:600 20px Inter,"Segoe UI",Arial,sans-serif;fill:#F2F0EA}
+</style>
+<rect width="1200" height="150" rx="12" fill="#0B0B0C"/>
+<rect x=".5" y=".5" width="1199" height="149" rx="11.5" stroke="#303038" fill="none"/>
+<path d="M400 25V125M800 25V125" stroke="#303038"/>
+<g transform="translate(36 0)"><text x="0" y="77" class="n">4+</text><text x="0" y="112" class="l">Years of experience</text></g>
+<g transform="translate(436 0)"><text x="0" y="77" class="n">14+</text><text x="0" y="112" class="l">Design engagements</text></g>
+<g transform="translate(836 0)"><text x="0" y="77" class="n">8</text><text x="0" y="112" class="l">Client markets</text></g>
+</svg>
