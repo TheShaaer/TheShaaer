@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="196" viewBox="0 0 1120 196" role="img" aria-labelledby="title desc">
+  <title id="title">How I work: Frame, validate, design systems, ship</title>
+  <desc id="desc">A four-stage design-to-code workflow with an animated signal moving along the stages. Each stage remains readable without animation.</desc>
+  <style>
+    .label{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:25px;font-weight:700;fill:#F2F0EA}
+    .detail{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:16px;fill:#B6B6B3}
+    .icon{fill:none;stroke:#73F3B0;stroke-width:2.7;stroke-linejoin:round;stroke-linecap:round}
+    .progress{animation:flow 8s ease-in-out infinite;transform-origin:0 0}
+    .p1{animation:step 8s ease-in-out infinite}
+    .p2{animation:step 8s ease-in-out 2s infinite}
+    .p3{animation:step 8s ease-in-out 4s infinite}
+    .p4{animation:step 8s ease-in-out 6s infinite}
+    @keyframes flow{0%,10%{transform:translateX(0)}25%,35%{transform:translateX(280px)}50%,60%{transform:translateX(560px)}75%,90%{transform:translateX(840px)}100%{transform:translateX(0)}}
+    @keyframes step{0%,16%{opacity:1}25%,100%{opacity:.4}}
+    @media(prefers-reduced-motion:reduce){.progress,.p1,.p2,.p3,.p4{animation:none}}
+  </style>
+  <rect width="1120" height="196" rx="12" fill="#0B0B0C"/>
+  <rect x=".5" y=".5" width="1119" height="195" rx="11.5" fill="none" stroke="#303038"/>
+  <path d="M280 26V144M560 26V144M840 26V144" stroke="#232329"/>
+  <g transform="translate(28 27)">
+    <g class="icon"><path d="M16 2 30 16 16 30 2 16Z"/><circle cx="16" cy="16" r="4"/><path d="M16 2v6M30 16h-6M16 30v-6M2 16h6"/></g>
+    <text x="0" y="75" class="label">Frame</text><text x="0" y="100" class="detail">Problem &amp; decision</text>
+  </g>
+  <g transform="translate(308 27)">
+    <g class="icon"><circle cx="13" cy="13" r="10"/><path d="m21 21 11 11M8 13h10M13 8v10"/></g>
+    <text x="0" y="75" class="label">Validate</text><text x="0" y="100" class="detail">Research &amp; evidence</text>
+  </g>
+  <g transform="translate(588 27)">
+    <g class="icon"><path d="M16 2 32 10 16 18 0 10Z M0 16l16 8 16-8M0 22l16 8 16-8"/></g>
+    <text x="0" y="75" class="label">Systemize</text><text x="0" y="100" class="detail">Flows &amp; components</text>
+  </g>
+  <g transform="translate(868 27)">
+    <g class="icon"><path d="m9 6-9 10 9 10M23 6l9 10-9 10M19 3l-6 26"/></g>
+    <text x="0" y="75" class="label">Ship</text><text x="0" y="100" class="detail">Build, learn, refine</text>
+  </g>
+  <path d="M35 163H1085" stroke="#232329" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="35" cy="163" r="4" fill="#14B894" class="p1"/>
+  <circle cx="315" cy="163" r="4" fill="#14B894" class="p2"/>
+  <circle cx="595" cy="163" r="4" fill="#14B894" class="p3"/>
+  <circle cx="875" cy="163" r="4" fill="#14B894" class="p4"/>
+  <circle cx="35" cy="163" r="7" fill="#73F3B0" class="progress"/>
+</svg>
