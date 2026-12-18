@@ -38,9 +38,12 @@ My early front-end experiments and learning projects are part of my design story
 
 ## GitHub activity
 
-<p align="left">
-  <a href="https://github.com/TheShaaer"><img width="49%" alt="TheShaaer's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=TheShaaer&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;bg_color=0B0B0C&amp;title_color=73F3B0&amp;text_color=F2F0EA&amp;icon_color=14B894&amp;ring_color=14B894&amp;cache_seconds=21600" /></a>
-  <a href="https://github.com/TheShaaer"><img width="49%" alt="TheShaaer's GitHub contribution streak" src="https://streak-stats.demolab.com?user=TheShaaer&amp;hide_border=true&amp;background=0B0B0C&amp;stroke=232329&amp;ring=14B894&amp;fire=73F3B0&amp;currStreakNum=F2F0EA&amp;sideNums=F2F0EA&amp;currStreakLabel=73F3B0&amp;sideLabels=F2F0EA&amp;dates=A9AAA8" /></a>
+<p align="center">
+  <a href="https://github.com/TheShaaer"><img width="72%" alt="TheShaaer's GitHub contribution streak and totals" src="https://streak-stats.demolab.com?user=TheShaaer&amp;hide_border=true&amp;background=0B0B0C&amp;stroke=232329&amp;ring=14B894&amp;fire=73F3B0&amp;currStreakNum=F2F0EA&amp;sideNums=F2F0EA&amp;currStreakLabel=73F3B0&amp;sideLabels=F2F0EA&amp;dates=A9AAA8" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TheShaaer"><img width="100%" alt="TheShaaer's recent GitHub contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=TheShaaer&amp;bg_color=0B0B0C&amp;color=F2F0EA&amp;line=14B894&amp;point=73F3B0&amp;area=true&amp;area_color=14B894&amp;hide_border=true&amp;custom_title=Recent%20contributions" /></a>
 </p>
 
 ---
