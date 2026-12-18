@@ -70,10 +70,9 @@ I use code to explore interaction, prototype ideas and understand what makes a p
   <a href="https://github.com/TheShaaer/Animated-JS-Clock"><img width="49%" alt="Animated JS Clock repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=TheShaaer&amp;repo=Animated-JS-Clock&amp;hide_border=true&amp;bg_color=0B0B0C&amp;title_color=73F3B0&amp;text_color=F2F0EA&amp;icon_color=14B894&amp;cache_seconds=21600" /></a>
 </p>
 
-- [**Personal portfolio (early version)**](https://github.com/TheShaaer/Personal-Portofolio-Website) — Front-end exploration
-- [**CSS Rank List**](https://github.com/TheShaaer/CSS-Rank-List) — CSS UI exploration
+<p><a href="https://github.com/TheShaaer/Personal-Portofolio-Website"><img src="./assets/links/early-portfolio.svg" alt="Earlier portfolio" width="154" height="32" /></a> <a href="https://github.com/TheShaaer/CSS-Rank-List"><img src="./assets/links/css-rank-list.svg" alt="CSS Rank List" width="138" height="32" /></a></p>
 
-[View all public repositories ↗](https://github.com/TheShaaer?tab=repositories)
+<p><a href="https://github.com/TheShaaer?tab=repositories"><img src="./assets/links/all-repositories.svg" alt="All public repositories" width="198" height="32" /></a></p>
 
 ## Selected work
 
@@ -81,18 +80,20 @@ I use code to explore interaction, prototype ideas and understand what makes a p
   <tr>
     <td width="50%" valign="top">
       <a href="https://theshaaer.com/work/tutoruu"><img width="100%" alt="Tutoruu Ruu AI study assistant on a laptop, portfolio artwork" src="./assets/tutoruu-preview.webp" /></a><br />
-      <strong><a href="https://theshaaer.com/work/tutoruu">Tutoruu</a></strong> · EdTech / AI<br />
+      <a href="https://theshaaer.com/work/tutoruu"><img src="./assets/links/tutoruu.svg" alt="Tutoruu" width="99" height="32" /></a><br /><sub>EdTech / AI</sub><br />
       AI learning, partner experiences and a multi-brand design system.
     </td>
     <td width="50%" valign="top">
       <a href="https://theshaaer.com/work/taa-marbuta"><img width="100%" alt="Taa Marbuta Arabic clinic details screen, portfolio artwork" src="./assets/taa-marbuta-preview.webp" /></a><br />
-      <strong><a href="https://theshaaer.com/work/taa-marbuta">Taa Marbuta</a></strong> · HealthTech / 0→1<br />
+      <a href="https://theshaaer.com/work/taa-marbuta"><img src="./assets/links/taa-marbuta.svg" alt="Taa Marbuta" width="132" height="32" /></a><br /><sub>HealthTech / 0→1</sub><br />
       Arabic-first patient and clinic experiences, designed around trust.
     </td>
   </tr>
 </table>
 
-More case studies: [Islam Online](https://theshaaer.com/work/islam-online) · [Wandr](https://theshaaer.com/work/wandr) · [Academia](https://theshaaer.com/work/academia)
+**More case studies**
+
+<p><a href="https://theshaaer.com/work/islam-online"><img src="./assets/links/islam-online.svg" alt="Islam Online" width="130" height="32" /></a> <a href="https://theshaaer.com/work/wandr"><img src="./assets/links/wandr.svg" alt="Wandr" width="90" height="32" /></a> <a href="https://theshaaer.com/work/academia"><img src="./assets/links/academia.svg" alt="Academia" width="112" height="32" /></a></p>
 
 ## GitHub activity
 
@@ -103,8 +104,10 @@ More case studies: [Islam Online](https://theshaaer.com/work/islam-online) · [W
 
 [![Animated contribution calendar snapshot: public activity from December 14, 2025 through December 18, 2026](./assets/contribution-snapshot.svg)](https://github.com/TheShaaer)
 
-<p align="center"><a href="https://github.com/TheShaaer">View live contribution history ↗</a></p>
+<p align="center"><a href="https://github.com/TheShaaer"><img src="./assets/links/contribution-history.svg" alt="Live contribution history" width="212" height="32" /></a></p>
 
 ---
 
-**Decisions first.** [theshaaer.com](https://theshaaer.com/) · [hi@theshaaer.com](mailto:hi@theshaaer.com)
+**Decisions first.**
+
+<p><a href="https://theshaaer.com/"><img src="./assets/links/website.svg" alt="theshaaer.com" width="143" height="32" /></a> <a href="mailto:hi@theshaaer.com"><img src="./assets/links/email.svg" alt="hi@theshaaer.com" width="165" height="32" /></a></p>
