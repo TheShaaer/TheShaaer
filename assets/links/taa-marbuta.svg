@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="32" viewBox="0 0 132 32" role="img" aria-label="Taa Marbuta">
+<rect x=".5" y=".5" width="131" height="31" rx="7" fill="#16181B" stroke="#36393D"/>
+<text x="11" y="21" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F2F0EA">Taa Marbuta</text>
+<path d="M110 21L119 12M111 12H119V20" fill="none" stroke="#73F3B0" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
