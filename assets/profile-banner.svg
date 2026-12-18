@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">TheShaaer — Complex products, made clear.</title>
+  <desc id="desc">A dark editorial banner with mint accents and a subtle animated progress line. Decisions first.</desc>
+  <style>
+    .display { font-family: Inter, "Segoe UI", Arial, sans-serif; font-weight: 700; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-weight: 600; letter-spacing: 1.1px; }
+    .signal { animation: signal 5s cubic-bezier(.45,0,.55,1) infinite; }
+    .cursor { animation: cursor 2.2s ease-in-out infinite; }
+    @keyframes signal {
+      0%, 10% { transform: translateX(0); }
+      45%, 55% { transform: translateX(95px); }
+      90%, 100% { transform: translateX(190px); }
+    }
+    @keyframes cursor { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .signal, .cursor { animation: none; }
+    }
+  </style>
+  <rect x="0" y="0" width="1200" height="310" rx="14" fill="#0B0B0C"/>
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="13.5" fill="none" stroke="#232329"/>
+  <path d="M48 76H1152" stroke="#232329"/>
+  <rect x="48" y="35" width="11" height="11" rx="2" fill="#73F3B0"/>
+  <text x="70" y="47" class="mono" font-size="20" fill="#F2F0EA">TheShaaer</text>
+  <text x="1152" y="47" class="mono" font-size="15" fill="#A9AAA8" text-anchor="end">PRODUCT &amp; UX DESIGNER</text>
+  <text x="45" y="155" class="display" font-size="76" letter-spacing="-3" fill="#F2F0EA">Complex products,</text>
+  <text x="45" y="232" class="display" font-size="76" letter-spacing="-3" fill="#73F3B0">made clear.</text>
+  <rect x="465" y="218" width="12" height="12" rx="2" fill="#73F3B0" class="cursor"/>
+  <path d="M872 104V247" stroke="#232329"/>
+  <text x="904" y="137" class="mono" font-size="17" fill="#A9AAA8">THE APPROACH</text>
+  <text x="904" y="170" class="display" font-size="30" fill="#F2F0EA">Decisions</text>
+  <text x="904" y="202" class="display" font-size="30" fill="#F2F0EA">first.</text>
+  <path d="M912 231H1102" fill="none" stroke="#39393F" stroke-width="2"/>
+  <circle cx="912" cy="231" r="3" fill="#A9AAA8"/>
+  <circle cx="1007" cy="231" r="3" fill="#A9AAA8"/>
+  <circle cx="1102" cy="231" r="3" fill="#A9AAA8"/>
+  <circle cx="912" cy="231" r="5" fill="#73F3B0" class="signal"/>
+  <path d="M48 264H1152" stroke="#232329"/>
+  <text x="48" y="289" class="mono" font-size="15" fill="#A9AAA8">0→1  ·  ARABIC-FIRST  ·  FRONT-END ROOTS</text>
+  <text x="1152" y="289" class="mono" font-size="15" fill="#73F3B0" text-anchor="end">THESHAAER.COM</text>
+</svg>
