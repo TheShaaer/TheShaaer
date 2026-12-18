@@ -29,6 +29,17 @@ My focus: **0→1 products**, **UX research**, **design systems**, **Arabic-firs
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-232329?style=for-the-badge&amp;logo=javascript&amp;logoColor=73F3B0" />
 </p>
 
+## From my repositories
+
+I use code to explore interaction, prototype ideas and understand what makes a product buildable.
+
+- [**Personal portfolio (early version)**](https://github.com/TheShaaer/Personal-Portofolio-Website) — Front-end exploration
+- [**VANS landing page**](https://github.com/TheShaaer/VANS-LandingPage) — Landing-page experiment
+- [**Animated JS Clock**](https://github.com/TheShaaer/Animated-JS-Clock) — Interaction experiment
+- [**CSS Rank List**](https://github.com/TheShaaer/CSS-Rank-List) — CSS UI exploration
+
+[View all public repositories ↗](https://github.com/TheShaaer?tab=repositories)
+
 ## Selected work
 
 <table>
@@ -48,24 +59,11 @@ My focus: **0→1 products**, **UX research**, **design systems**, **Arabic-firs
 
 More case studies: [Islam Online](https://theshaaer.com/work/islam-online) · [Wandr](https://theshaaer.com/work/wandr) · [Academia](https://theshaaer.com/work/academia)
 
-## From my repositories
-
-I use code to explore interaction, prototype ideas and understand what makes a product buildable.
-
-- [**Personal portfolio (early version)**](https://github.com/TheShaaer/Personal-Portofolio-Website) — Front-end exploration
-- [**VANS landing page**](https://github.com/TheShaaer/VANS-LandingPage) — Landing-page experiment
-- [**Animated JS Clock**](https://github.com/TheShaaer/Animated-JS-Clock) — Interaction experiment
-- [**CSS Rank List**](https://github.com/TheShaaer/CSS-Rank-List) — CSS UI exploration
-
-[View all public repositories ↗](https://github.com/TheShaaer?tab=repositories)
-
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/TheShaaer"><img width="72%" alt="Total contributions, current streak and longest streak for TheShaaer" src="https://streak-stats.demolab.com?user=TheShaaer&amp;hide_border=true&amp;background=0B0B0C&amp;stroke=232329&amp;ring=14B894&amp;fire=73F3B0&amp;currStreakNum=F2F0EA&amp;sideNums=F2F0EA&amp;currStreakLabel=73F3B0&amp;sideLabels=F2F0EA&amp;dates=A9AAA8" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/TheShaaer?tab=repositories"><img width="55%" alt="Language distribution of TheShaaer's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheShaaer&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=0B0B0C&amp;title_color=73F3B0&amp;text_color=F2F0EA&amp;custom_title=Public%20repository%20languages&amp;cache_seconds=21600" /></a>
+  <a href="https://github.com/TheShaaer"><img width="57%" alt="Total contributions, current streak and longest streak for TheShaaer" src="https://streak-stats.demolab.com?user=TheShaaer&amp;hide_border=true&amp;background=0B0B0C&amp;stroke=232329&amp;ring=14B894&amp;fire=73F3B0&amp;currStreakNum=F2F0EA&amp;sideNums=F2F0EA&amp;currStreakLabel=73F3B0&amp;sideLabels=F2F0EA&amp;dates=A9AAA8" /></a>
+  <a href="https://github.com/TheShaaer?tab=repositories"><img width="41%" alt="Language distribution of TheShaaer's public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheShaaer&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=0B0B0C&amp;title_color=73F3B0&amp;text_color=F2F0EA&amp;custom_title=Public%20repository%20languages&amp;cache_seconds=21600" /></a>
 </p>
 
 <p align="center"><a href="https://github.com/TheShaaer">View contribution history ↗</a></p>
