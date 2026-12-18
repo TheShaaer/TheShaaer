@@ -1,99 +1,50 @@
-<h1 align="center"> Hi there, <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
-         alt="Waving hand animated gif"
-         height="45"
-         width="45" /> I am Abdelrhman Mohamed</h1>
+[![TheShaaer — Complex products, made clear.](./assets/profile-banner.svg)](https://theshaaer.com/)
 
+# Abdelrhman M. Ahmed
 
-[![Linkedin Badge](https://img.shields.io/badge/-AbdelrhmanMohamed-blue?style=flat-square&logo=Linkedin&logoColor=white&link=[https://www.linkedin.com/in/theshaaer/)](https://www.linkedin.com/in/theshaaer/)
-[![Twitter Badge](https://img.shields.io/badge/-@TheShaaer-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/TheShaaer)](https://twitter.com/TheShaaer)
-[![Behance Badge](https://img.shields.io/badge/-AbdelrhmanMohamed-0057ff?style=flat-square&labelColor=0057ff&logo=behance&logoColor=white&link=https://www.behance.net/TheShaaer)](https://www.behance.net/TheShaaer)
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=TheShaaer)
+**Product & UX Designer** · Cairo, Egypt
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&duration=6000&vCenter=true&multiline=true&width=1000&height=200&lines=I+believe+that+programming+is+a+form+of+art%2C;+which+encourages+me+to+keep+trying+to+make+my+masterpiece!)](https://git.io/typing-svg)
-Hey, it's me, [Abdelrhman Mohamed](https://www.linkedin.com/in/theshaaer/). I'm currently pursuing a bachelor degree in Information Systems at [Cairo University](https://cu.edu.eg/Home).
+I started in front-end development and moved into product design. Today, I work on complex, early-stage products, bringing research, product judgment, design systems and engineering constraints together.
 
-From Software Development to Design: Creating User-Friendly Designs That Work
+I'm a UI/UX Designer at **Luftborn** and Country Manager (Egypt) at **Figmawya**.
 
-As a software developer, I loved figuring out how to solve tricky problems. But I found my true calling in design, where I get to make things that are not only useful but also look great.
+[**Portfolio ↗**](https://theshaaer.com/) · [LinkedIn](https://www.linkedin.com/in/theshaaer/) · [Behance](https://www.behance.net/TheShaaer) · [Dribbble](https://dribbble.com/TheShaaer) · [X](https://x.com/TheShaaer) · [Email](mailto:hi@theshaaer.com)
 
-I've spent the last few years getting really good at UI/UX design, working with different kinds of Clients to come up with designs that people love to use. I focus on making interfaces that are easy to use and look good, telling stories through brands, and making sure that the whole experience is enjoyable for the user.
+## Decisions first.
 
-Switching from software development to design has shown me how important it is to work together, keep improving, and really understand what people need. I believe that good design isn't just about looking good—it's about making life better for people.
+| Focus | What it means in practice |
+| :--- | :--- |
+| **0→1 product design** | Turn ambiguous problems into clear, buildable product decisions. |
+| **Research & UX** | Test assumptions with real people and make the evidence visible. |
+| **Design systems** | Design reusable foundations, states and patterns that can evolve. |
+| **Arabic-first & bilingual** | Plan for RTL, localization and accessibility from the start. |
+| **Design × engineering** | Think in constraints, edge cases and handoffs—not just screens. |
 
-If you need a designer who's all about using tech skills to make creative designs, I'm your person. Let's chat and make something awesome!
+## Selected product work
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=TheShaaer&show_icons=true&locale=en" alt="TheShaaer" /></p>
+- **Tutoruu** — AI-assisted learning, student and partner experiences, and a multi-brand design system.
+- **Taa Marbuta** — Arabic-first healthcare experiences designed around trust.
+- **Islam Online** — An evolving design system for a long-established Arabic platform.
+- **Wandr** — A two-sided travel experience for travelers and agencies.
+- **Academia** — An academic platform serving three distinct user groups.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TheShaaer&layout=compact&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
+[Explore the case studies ↗](https://theshaaer.com/)
 
+## On GitHub
 
+My early front-end experiments and learning projects are part of my design story. I still use code to explore interaction, prototype ideas and understand what makes a product buildable.
 
-## 🌱 I’m currently interested in
+[Previous portfolio](https://github.com/TheShaaer/Personal-Portofolio-Website) · [VANS landing page](https://github.com/TheShaaer/VANS-LandingPage) · [CSS experiments](https://github.com/TheShaaer/CSS-Rank-List) · [All public repositories ↗](https://github.com/TheShaaer?tab=repositories)
 
-- UI/UX Design [Figma](https://www.figma.com/)
-- Front-End Web Development
-- Data Visualization Using [Tableau](https://www.tableau.com/)
-- WordPress Theme Development
-- Back-End Using [Laravel](https://laravel.com/)
+## GitHub activity
 
-## 🌱 I’m currently learning
+<p align="left">
+  <a href="https://github.com/TheShaaer"><img width="49%" alt="TheShaaer's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=TheShaaer&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;bg_color=0B0B0C&amp;title_color=73F3B0&amp;text_color=F2F0EA&amp;icon_color=14B894&amp;ring_color=14B894&amp;cache_seconds=21600" /></a>
+  <a href="https://github.com/TheShaaer"><img width="49%" alt="TheShaaer's GitHub contribution streak" src="https://streak-stats.demolab.com?user=TheShaaer&amp;hide_border=true&amp;background=0B0B0C&amp;stroke=232329&amp;ring=14B894&amp;fire=73F3B0&amp;currStreakNum=F2F0EA&amp;sideNums=F2F0EA&amp;currStreakLabel=73F3B0&amp;sideLabels=F2F0EA&amp;dates=A9AAA8" /></a>
+</p>
 
-- XR Development
-- Unity Development
-- Data Analytics
+---
 
-## 👨🏻‍💻 Projects I made
+**Start with the decision. Design the system around it.**
 
-### 🌐	Full Websites Projects
-
-- [Personal portfolio website](https://github.com/TheShaaer/TheShaaer.github.io) - [Visiual](https://TheShaaer.github.io)
-- [1 page personal website](https://github.com/TheShaaer/Personal-Portofolio-Website)
-- [Vans Landing page](https://github.com/TheShaaer/VANS-LandingPage)
-
-### ⚡	Small CSS/JS Projects
-
-- [Analog and Digital Clock](https://github.com/TheShaaer/Animated-JS-Clock)
-- [Video fading effect](https://github.com/TheShaaer/Video-Fading-Effect)
-- [Glassmorphism Rank List](https://github.com/TheShaaer/CSS-Rank-List)
-- [Drawing Ferb](https://github.com/TheShaaer/CSS_Ferb)
-
-### 📚	Udacity Projects
-
-- [Weather journal app](https://github.com/TheShaaer/Udacity_weather-journal-app)
-- [Landing page](https://github.com/TheShaaer/Udacity_landing_page)
-
-### 🎓 University projects
-
-#### Introduction to Database Systems
-
-- [Admin-WindowsForm](https://github.com/TheShaaer/Admin-WindowsForms)
-
-#### Web Technology
-
-- [FCAI LabTracker](https://github.com/TheShaaer/FCAI_LabTracker-Login-Page)
-
-#### Data Structure
-
-- [Flip this Tree](https://github.com/TheShaaer/Flipped-Tree)
-- [BinaryInsertionSort-Performance](https://github.com/TheShaaer/BinaryInsertionSort-Performance)
-- [PhoneDirectory_App](https://github.com/TheShaaer/PhoneDirectory_App)
-- [StringOpreations-app](https://github.com/TheShaaer/StringOpreations-app)
-
-#### Introduction to Networks
-- [TCP SocketPrograming](https://github.com/TheShaaer/TCP-SocketPrograming)
-- [UDP SocketProgramming](https://github.com/TheShaaerElsha3er117/UDP-SocketProgramming)
-
-
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)
-
-
-<div align="center">
-
-### Show some ❤️ by starring some of the repositories!
-
-</div>
-<!---
-TheShaaer/TheShaaer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[theshaaer.com](https://theshaaer.com/) · [hi@theshaaer.com](mailto:hi@theshaaer.com)
